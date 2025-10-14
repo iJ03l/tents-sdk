@@ -1,0 +1,49 @@
+{
+  "name": "@tents/sdk",
+  "version": "1.0.0",
+  "description": "Official JavaScript SDK for TENTS crypto payment gateway",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "browser": "dist/index.umd.js",
+  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "tents",
+    "crypto",
+    "payment",
+    "gateway",
+    "cryptocurrency",
+    "bitcoin",
+    "ethereum"
+  ],
+  "author": "TENTS",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tents/tents-sdk"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-node-resolve": "^15.2.0",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-typescript": "^11.1.5",
+    "@types/node": "^20.10.0",
+    "@vitest/ui": "^1.0.0",
+    "rollup": "^4.9.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  }
+}
